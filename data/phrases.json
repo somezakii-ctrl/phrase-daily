@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "p001",
+    "scene": "日常口语",
+    "phrase": "not my cup of tea",
+    "cn": "不是我的菜；不合口味",
+    "ex": "Camping isn't really my cup of tea.",
+    "ex_cn": "露营实在不是我的兴趣所在。",
+    "words": "not adv. 不｜my pron. 我的｜cup n. 杯子｜of prep. ……的｜tea n. 茶",
+    "note": "字面“不是我那杯茶”，口语中表示某事物不合自己的口味或兴趣，语气委婉。"
+  },
+  {
+    "id": "p002",
+    "scene": "日常口语",
+    "phrase": "hit the ground running",
+    "cn": "一上来就进入状态",
+    "ex": "She hit the ground running on her first day at work.",
+    "ex_cn": "她上班第一天就立刻上手了。",
+    "words": "hit v. 击中；到达｜the art. 定冠词｜ground n. 地面｜running v-ing 奔跑",
+    "note": "字面“落地就跑”，指一上手就进入状态、无需过渡；常接 on/with。"
+  },
+  {
+    "id": "p003",
+    "scene": "日常口语",
+    "phrase": "a piece of cake",
+    "cn": "小菜一碟；很容易",
+    "ex": "The test was a piece of cake after a week of review.",
+    "ex_cn": "复习了一周，考试简直小菜一碟。",
+    "words": "a art. 一块｜piece n. 块；片｜of prep. ……的｜cake n. 蛋糕",
+    "note": "字面“一块蛋糕”，比喻某事轻而易举；多作表语：It's a piece of cake."
+  },
+  {
+    "id": "p004",
+    "scene": "日常口语",
+    "phrase": "on the same page",
+    "cn": "想法一致；有共识",
+    "ex": "Let's make sure we're on the same page before we start.",
+    "ex_cn": "开始之前先确认我们理解一致。",
+    "words": "on prep. 在……上｜the art. 定冠词｜same adj. 相同的｜page n. 页",
+    "note": "字面“在同一页”，指彼此想法一致、信息同步；常与 be / get / keep 连用。"
+  },
+  {
+    "id": "p005",
+    "scene": "日常口语",
+    "phrase": "cut to the chase",
+    "cn": "直奔主题",
+    "ex": "Let's cut to the chase: what's the price?",
+    "ex_cn": "直接说重点吧，价格是多少？",
+    "words": "cut v. 切；剪｜to prep. 到｜the art. 定冠词｜chase n. 追逐",
+    "note": "源自电影剪辑术语，指跳过铺垫、直奔重点；常用于祈使：Let's cut to the chase."
+  },
+  {
+    "id": "p006",
+    "scene": "日常口语",
+    "phrase": "long story short",
+    "cn": "长话短说",
+    "ex": "Long story short, we missed the last train.",
+    "ex_cn": "长话短说，我们错过了末班车。",
+    "words": "long adj. 长的｜story n. 故事｜short adj. 短的",
+    "note": "固定说法，= to cut a long story short；作句子状语，表示“长话短说”。"
+  },
+  {
+    "id": "p007",
+    "scene": "日常口语",
+    "phrase": "get the hang of it",
+    "cn": "摸到门道；上手",
+    "ex": "It took me a week to get the hang of it.",
+    "ex_cn": "我花了一周才摸着门道。",
+    "words": "get v. 获得｜the art. 定冠词｜hang n. 门道；诀窍｜of prep. ……的｜it pron. 它",
+    "note": "hang 在此作名词，指操作诀窍；get the hang of sth 表示熟悉门道、开始上手。"
+  },
+  {
+    "id": "p008",
+    "scene": "日常口语",
+    "phrase": "out of the blue",
+    "cn": "突然地；出乎意料",
+    "ex": "He called me out of the blue after three years.",
+    "ex_cn": "他隔了三年突然给我打了电话。",
+    "words": "out of prep. 从……出来｜the art. 定冠词｜blue n. 蓝天；天空",
+    "note": "来自 out of the blue sky（晴空突然打雷），指毫无征兆地、突然地。"
+  },
+  {
+    "id": "p009",
+    "scene": "日常口语",
+    "phrase": "sleep on it",
+    "cn": "先想一晚再决定",
+    "ex": "You don't have to answer now; sleep on it.",
+    "ex_cn": "不用现在答复，先考虑一晚。",
+    "words": "sleep v. 睡｜on prep. 在……上｜it pron. 它",
+    "note": "字面“睡在它上面”，指把决定放一晚、想清楚再说；后接 it 或具体问题。"
+  },
+  {
+    "id": "p010",
+    "scene": "日常口语",
+    "phrase": "call it a day",
+    "cn": "今天到此为止",
+    "ex": "It's already nine. Let's call it a day.",
+    "ex_cn": "都九点了，今天就到这儿吧。",
+    "words": "call v. 称；算作｜it pron. 它｜a art. 一个｜day n. 天；工作日",
+    "note": "指今天到此收工、结束工作；常用于工作或活动收尾时。"
+  },
+  {
+    "id": "p011",
+    "scene": "日常口语",
+    "phrase": "a long shot",
+    "cn": "希望渺茫的尝试",
+    "ex": "It's a long shot, but let's apply anyway.",
+    "ex_cn": "希望不大，但还是投一下吧。",
+    "words": "a art. 一个｜long adj. 远的｜shot n. 射击；投篮",
+    "note": "源自远距离投篮，指成功希望不大的一次尝试；常作表语：It's a long shot."
+  },
+  {
+    "id": "p012",
+    "scene": "日常口语",
+    "phrase": "beat around the bush",
+    "cn": "拐弯抹角",
+    "ex": "Stop beating around the bush and tell me what happened.",
+    "ex_cn": "别绕圈子了，直接告诉我怎么了。",
+    "words": "beat v. 敲打｜around prep. 围绕｜the art. 定冠词｜bush n. 灌木丛",
+    "note": "字面“敲打灌木丛”，指说话拐弯抹角、不直说；常与 stop / without 连用。"
+  },
+  {
+    "id": "p013",
+    "scene": "日常口语",
+    "phrase": "in the same boat",
+    "cn": "处境相同；同病相怜",
+    "ex": "We're both short on time, so we're in the same boat.",
+    "ex_cn": "我们都缺时间，算是同病相怜。",
+    "words": "in prep. 在……里｜the art. 定冠词｜same adj. 相同的｜boat n. 船",
+    "note": "字面“同坐一条船”，指处境相同（多指困境）；常与 be 连用。"
+  },
+  {
+    "id": "p014",
+    "scene": "日常口语",
+    "phrase": "keep an eye on",
+    "cn": "留意；帮忙盯着",
+    "ex": "Could you keep an eye on my bag for a minute?",
+    "ex_cn": "帮我看一会儿包好吗？",
+    "words": "keep v. 保持｜an art. 一个｜eye n. 眼睛；目光｜on prep. 在……上",
+    "note": "keep an eye on sb/sth 表示留意、帮忙照看；比 watch 更口语。"
+  },
+  {
+    "id": "p015",
+    "scene": "日常口语",
+    "phrase": "run out of",
+    "cn": "用完；耗尽",
+    "ex": "We ran out of milk this morning.",
+    "ex_cn": "今天早上牛奶喝完了。",
+    "words": "run v. 跑｜out of prep. 用完；从……出来｜of prep. ……的",
+    "note": "后接消耗品，表示把某物用完、耗尽：We ran out of time."
+  },
+  {
+    "id": "p016",
+    "scene": "职场",
+    "phrase": "follow up on",
+    "cn": "跟进",
+    "ex": "I'll follow up on the invoice tomorrow.",
+    "ex_cn": "我明天跟进一下那张发票。",
+    "words": "follow v. 跟随｜up adv. 向前；彻底｜on prep. 关于；针对",
+    "note": "follow up on sth 表示对已提及的事项持续跟进；也可说 follow up with sb。"
+  },
+  {
+    "id": "p017",
+    "scene": "职场",
+    "phrase": "take the lead",
+    "cn": "牵头；主导",
+    "ex": "Sarah will take the lead on this project.",
+    "ex_cn": "这个项目由 Sarah 牵头。",
+    "words": "take v. 拿；承担｜the art. 定冠词｜lead n. 领先；主导地位",
+    "note": "lead 在此作名词；take the lead 指牵头、率先行动，后常接 in sth。"
+  },
+  {
+    "id": "p018",
+    "scene": "职场",
+    "phrase": "touch base",
+    "cn": "简短碰一下；对个进度",
+    "ex": "Let's touch base on Friday before the launch.",
+    "ex_cn": "周五上线前我们碰一下。",
+    "words": "touch v. 触碰｜base n. 基地；据守点",
+    "note": "源自棒球，指短暂联系一下、对个进度；touch base with sb / on sth。"
+  },
+  {
+    "id": "p019",
+    "scene": "职场",
+    "phrase": "in the loop",
+    "cn": "知情；在沟通圈内",
+    "ex": "Please keep me in the loop on any changes.",
+    "ex_cn": "有任何变化请同步给我。",
+    "words": "in prep. 在……里｜the art. 定冠词｜loop n. 圈；环",
+    "note": "字面“在圈里”，指在信息沟通圈内、能及时知情；常与 keep / stay / be 连用。"
+  },
+  {
+    "id": "p020",
+    "scene": "职场",
+    "phrase": "circle back",
+    "cn": "回头再议",
+    "ex": "Let's circle back to the budget after lunch.",
+    "ex_cn": "预算的事午饭后再聊。",
+    "words": "circle v. 转圈｜back adv. 回",
+    "note": "字面“绕回来”，职场中指把话题或事项留到之后再谈；circle back on/to sth。"
+  },
+  {
+    "id": "p021",
+    "scene": "职场",
+    "phrase": "push back",
+    "cn": "提出异议；反弹",
+    "ex": "The client pushed back on the timeline.",
+    "ex_cn": "客户对时间表提出了异议。",
+    "words": "push v. 推｜back adv. 向后",
+    "note": "字面“往后推”，指对提议提出异议或抵制；push back on sth，也可作名词。"
+  },
+  {
+    "id": "p022",
+    "scene": "职场",
+    "phrase": "deliver on time",
+    "cn": "按时交付",
+    "ex": "We need two more designers to deliver on time.",
+    "ex_cn": "要按时交付，我们还得再要两名设计。",
+    "words": "deliver v. 交付；递交｜on prep. 在……上｜time n. 时间",
+    "note": "deliver on a promise 是“兑现承诺”；on time 指按时，强调不迟到。"
+  },
+  {
+    "id": "p023",
+    "scene": "职场",
+    "phrase": "pick up the slack",
+    "cn": "补上空缺；替人分担",
+    "ex": "While Tom is away, the team will pick up the slack.",
+    "ex_cn": "Tom 不在期间，团队会补上他的活。",
+    "words": "pick up v. 捡起；接手｜the art. 定冠词｜slack n. 松弛；松懈",
+    "note": "slack 原指松掉的绳子，pick up the slack 指补上空缺、替别人分担活。"
+  },
+  {
+    "id": "p024",
+    "scene": "职场",
+    "phrase": "on track",
+    "cn": "按计划推进",
+    "ex": "The project is still on track for June.",
+    "ex_cn": "项目仍按计划在六月完成。",
+    "words": "on prep. 在……上｜track n. 轨道",
+    "note": "字面“在轨道上”，指按计划推进；常与 be / keep / stay 连用，反义 behind schedule。"
+  },
+  {
+    "id": "p025",
+    "scene": "职场",
+    "phrase": "behind schedule",
+    "cn": "进度落后",
+    "ex": "We're two days behind schedule.",
+    "ex_cn": "我们比计划晚了两天。",
+    "words": "behind prep. 在……后面｜schedule n. 时间表；进度表",
+    "note": "指进度落后于计划；反义 ahead of schedule，可加具体时长：two days behind schedule。"
+  },
+  {
+    "id": "p026",
+    "scene": "职场",
+    "phrase": "first things first",
+    "cn": "先办要紧的",
+    "ex": "First things first: who signs off on the final review?",
+    "ex_cn": "先说最要紧的：最终审核谁批？",
+    "words": "first adj. 第一的｜things n. 事情（复数）｜first adj. 首先",
+    "note": "口语句式，用于开篇强调轻重缓急：先把要紧的事办了。"
+  },
+  {
+    "id": "p027",
+    "scene": "职场",
+    "phrase": "step up",
+    "cn": "挺身而出；担起来",
+    "ex": "Someone has to step up and own this decision.",
+    "ex_cn": "总得有人站出来担起这个决定。",
+    "words": "step v. 迈步｜up adv. 上前；站出来",
+    "note": "step up 指在需要时挺身而出、担起责任；后常接 to + 名词或 to do。"
+  },
+  {
+    "id": "p028",
+    "scene": "职场",
+    "phrase": "ramp up",
+    "cn": "加速；加大力度",
+    "ex": "We'll ramp up hiring next quarter.",
+    "ex_cn": "下季度我们会加大招聘力度。",
+    "words": "ramp n./v. 坡道；逐步升高｜up adv. 向上；加大",
+    "note": "原指沿坡道提升，现指加速、加大力度或产量：ramp up production。"
+  },
+  {
+    "id": "p029",
+    "scene": "职场",
+    "phrase": "sign off on",
+    "cn": "签字批准",
+    "ex": "The legal team still needs to sign off on the contract.",
+    "ex_cn": "法务还需要批准这份合同。",
+    "words": "sign v. 签字｜off adv. 离开；完成｜on prep. 关于；在……上",
+    "note": "sign off on sth 指正式签字批准某方案或支出；原义是签署后放下笔。"
+  },
+  {
+    "id": "p030",
+    "scene": "职场",
+    "phrase": "wear many hats",
+    "cn": "身兼多职",
+    "ex": "In a small startup, everyone wears many hats.",
+    "ex_cn": "在小创业公司，人人都身兼数职。",
+    "words": "wear v. 戴着｜many adj. 许多｜hats n. 帽子（复数）",
+    "note": "字面“戴很多顶帽子”，比喻一个人身兼多职、扮演多种角色。"
+  },
+  {
+    "id": "p031",
+    "scene": "会议",
+    "phrase": "kick off",
+    "cn": "启动；开场",
+    "ex": "We'll kick off the meeting with a quick update.",
+    "ex_cn": "会议先用一段简短通报开场。",
+    "words": "kick v. 踢｜off adv. 离开；开始",
+    "note": "源自足球开球，指启动活动或开场；后接宾语：kick off the meeting。"
+  },
+  {
+    "id": "p032",
+    "scene": "会议",
+    "phrase": "walk through",
+    "cn": "逐条过一遍；演示讲解",
+    "ex": "Let me walk you through the new process.",
+    "ex_cn": "我把新流程给你过一遍。",
+    "words": "walk v. 走｜through prep. 穿过；从头到尾",
+    "note": "指带着人一步步过一遍、演示讲解；作名词写作 walkthrough。"
+  },
+  {
+    "id": "p033",
+    "scene": "会议",
+    "phrase": "in a nutshell",
+    "cn": "简而言之",
+    "ex": "In a nutshell, we need more time and less cost.",
+    "ex_cn": "简单说，我们要更多时间、更少成本。",
+    "words": "in prep. 在……里｜a art. 一个｜nutshell n. 坚果壳",
+    "note": "字面“装在坚果壳里”，源自把长篇内容缩写进小壳的典故，指简要地说。"
+  },
+  {
+    "id": "p034",
+    "scene": "会议",
+    "phrase": "park that",
+    "cn": "先搁置；放一放",
+    "ex": "Let's park that idea for now and come back to it later.",
+    "ex_cn": "这个想法先放一放，之后再议。",
+    "words": "park v. 停放｜that pron. 那件事",
+    "note": "字面“把议题先停到一边”，会议中表示先搁置、暂不讨论。"
+  },
+  {
+    "id": "p035",
+    "scene": "会议",
+    "phrase": "come up with",
+    "cn": "想出；提出",
+    "ex": "Can you come up with two more options by tomorrow?",
+    "ex_cn": "明天之前能再想出两个方案吗？",
+    "words": "come v. 来｜up adv. 向上；出现｜with prep. 带着",
+    "note": "表示想出一个主意或提出方案；宾语放在 up 之后，不可拆成 come with up。"
+  },
+  {
+    "id": "p036",
+    "scene": "会议",
+    "phrase": "back it up",
+    "cn": "用证据支撑",
+    "ex": "Could you back that up with some numbers?",
+    "ex_cn": "这个能用数据支撑一下吗？",
+    "words": "back v. 支持；背书｜it pron. 它｜up adv. 彻底；起来",
+    "note": "指用证据或数据支撑说法；back up your claim，it 指代观点。"
+  },
+  {
+    "id": "p037",
+    "scene": "会议",
+    "phrase": "agree to disagree",
+    "cn": "各自保留意见",
+    "ex": "We'll have to agree to disagree on this point.",
+    "ex_cn": "这一点我们只能各自保留意见。",
+    "words": "agree v. 同意｜to prep. 对于｜disagree v. 不同意",
+    "note": "固定说法，指双方求同存异、各自保留意见，不再争下去。"
+  },
+  {
+    "id": "p038",
+    "scene": "会议",
+    "phrase": "take it offline",
+    "cn": "会后单独聊",
+    "ex": "Good question. Let's take it offline.",
+    "ex_cn": "好问题，我们会后单独聊。",
+    "words": "take v. 拿；带到｜it pron. 它｜offline adv. 线下；会后",
+    "note": "会议用语，字面“把它拿到线下”，指会后单独沟通、不占会议时间。"
+  },
+  {
+    "id": "p039",
+    "scene": "会议",
+    "phrase": "move the needle",
+    "cn": "带来实质改变",
+    "ex": "Will this feature really move the needle?",
+    "ex_cn": "这个功能真能带来实质变化吗？",
+    "words": "move v. 移动｜the art. 定冠词｜needle n. 指针",
+    "note": "字面“拨动仪表指针”，指带来可感知的实质改变或成果。"
+  },
+  {
+    "id": "p040",
+    "scene": "会议",
+    "phrase": "low-hanging fruit",
+    "cn": "好啃的那部分；容易出成果的事",
+    "ex": "Let's start with the low-hanging fruit.",
+    "ex_cn": "先从容易出成果的地方下手。",
+    "words": "low adj. 低的｜hanging adj. 悬挂的｜fruit n. 果实",
+    "note": "字面“挂在低处的果子”，比喻最容易摘取、最容易见成果的部分。"
+  },
+  {
+    "id": "p041",
+    "scene": "会议",
+    "phrase": "bandwidth",
+    "cn": "精力；人手",
+    "ex": "I don't have the bandwidth for another project this month.",
+    "ex_cn": "这个月我实在没精力再接一个项目。",
+    "words": "band n. 频带｜width n. 宽度",
+    "note": "本指网络带宽，口语中常指个人的精力、时间或团队人手：Do you have the bandwidth?"
+  },
+  {
+    "id": "p042",
+    "scene": "会议",
+    "phrase": "on the fence",
+    "cn": "犹豫不决；拿不定主意",
+    "ex": "Two people are still on the fence about the new plan.",
+    "ex_cn": "还有两个人对新方案拿不定主意。",
+    "words": "on prep. 在……上｜the art. 定冠词｜fence n. 栅栏",
+    "note": "字面“骑在栅栏上”，指犹豫不决、还没站队；常与 sit / be 连用。"
+  },
+  {
+    "id": "p043",
+    "scene": "邮件",
+    "phrase": "reach out to",
+    "cn": "联系；接洽",
+    "ex": "Feel free to reach out to me with any questions.",
+    "ex_cn": "有任何问题欢迎随时联系我。",
+    "words": "reach v. 伸出；伸手｜out adv. 向外｜to prep. 向；对",
+    "note": "reach out to sb 指主动联系、接洽某人；语气比 contact 更友好。"
+  },
+  {
+    "id": "p044",
+    "scene": "邮件",
+    "phrase": "at your earliest convenience",
+    "cn": "方便时尽快",
+    "ex": "Please reply at your earliest convenience.",
+    "ex_cn": "请尽早回复。",
+    "words": "at prep. 在（某时）｜your pron. 你的｜earliest adj. 最早的｜convenience n. 方便",
+    "note": "邮件礼貌用语，请对方方便时尽早处理；比 asap 委婉。"
+  },
+  {
+    "id": "p045",
+    "scene": "邮件",
+    "phrase": "attached please find",
+    "cn": "附件请查收",
+    "ex": "Attached please find the meeting minutes.",
+    "ex_cn": "会议纪要请见附件。",
+    "words": "attached adj. 附上的｜please adv. 请｜find v. 找到；看到",
+    "note": "正式邮件开头用语，意为“附件请查收”；后接文件名：attached please find the report。"
+  },
+  {
+    "id": "p046",
+    "scene": "邮件",
+    "phrase": "to whom it may concern",
+    "cn": "致相关负责人（正式开头）",
+    "ex": "To whom it may concern, I am writing to request a refund.",
+    "ex_cn": "致相关负责人：我写信是申请退款。",
+    "words": "to prep. 致｜whom pron. 谁（宾格）｜it pron. 它｜may v. 可能｜concern v. 涉及",
+    "note": "不知收件人姓名时的正式称呼，相当于“致相关负责人”；用于证明信、推荐信等。"
+  },
+  {
+    "id": "p047",
+    "scene": "邮件",
+    "phrase": "per your request",
+    "cn": "按您的要求",
+    "ex": "Per your request, I have revised the draft.",
+    "ex_cn": "按您的要求，我修改了草稿。",
+    "words": "per prep. 按照｜your pron. 你的｜request n. 请求",
+    "note": "商务信函用语，表示“按您的要求”；per 在商务英语中常表“按照”。"
+  },
+  {
+    "id": "p048",
+    "scene": "邮件",
+    "phrase": "keep you posted",
+    "cn": "随时向你通报",
+    "ex": "I'll keep you posted on the progress.",
+    "ex_cn": "进展如何我会随时告诉你。",
+    "words": "keep v. 保持｜you pron. 你｜posted adj. 知情的；被通报的",
+    "note": "keep sb posted (on sth) 指随时向某人通报进展；posted 是“被通知到的”。"
+  },
+  {
+    "id": "p049",
+    "scene": "邮件",
+    "phrase": "in response to",
+    "cn": "回应；针对",
+    "ex": "In response to your inquiry, here is the updated price list.",
+    "ex_cn": "关于您的询问，这是更新后的价目表。",
+    "words": "in prep. 在……中｜response n. 回应｜to prep. 对；针对",
+    "note": "表示“为回应……”；邮件开头常用 In response to your email...。"
+  },
+  {
+    "id": "p050",
+    "scene": "邮件",
+    "phrase": "as a heads-up",
+    "cn": "提前提醒一下",
+    "ex": "Just as a heads-up, the deadline has moved to Monday.",
+    "ex_cn": "提前提醒一下，截止日改到周一了。",
+    "words": "as prep. 作为｜a art. 一个｜heads-up n. 提前提醒",
+    "note": "heads-up 原为体育里的“抬头看”，现指提前打招呼、先提醒一声。"
+  },
+  {
+    "id": "p051",
+    "scene": "邮件",
+    "phrase": "looking forward to",
+    "cn": "期待",
+    "ex": "Looking forward to hearing from you.",
+    "ex_cn": "期待您的回复。",
+    "words": "looking v-ing 期待｜forward adv. 向前｜to prep. 对；向",
+    "note": "to 是介词，后接名词或动名词：looking forward to hearing from you。"
+  },
+  {
+    "id": "p052",
+    "scene": "邮件",
+    "phrase": "loop in",
+    "cn": "把某人拉进沟通",
+    "ex": "I'll loop in the design team.",
+    "ex_cn": "我把设计团队拉进来。",
+    "words": "loop n./v. 圈；使成环｜in adv. 进入",
+    "note": "loop sb in (on sth) 指把某人拉进邮件或讨论里，让其知情参与。"
+  },
+  {
+    "id": "p053",
+    "scene": "社交",
+    "phrase": "break the ice",
+    "cn": "打破冷场",
+    "ex": "He told a joke to break the ice.",
+    "ex_cn": "他讲了个笑话缓解气氛。",
+    "words": "break v. 打破｜the art. 定冠词｜ice n. 冰",
+    "note": "字面“破冰”，指在陌生场合先开口缓和气氛；相关词 icebreaker（破冰话题）。"
+  },
+  {
+    "id": "p054",
+    "scene": "社交",
+    "phrase": "long time no see",
+    "cn": "好久不见",
+    "ex": "Long time no see! How have you been?",
+    "ex_cn": "好久不见，你最近怎么样？",
+    "words": "long adj. 长的｜time n. 时间｜no adv. 没有｜see v. 见面",
+    "note": "口语寒暄，好久不见；据说是早年唐人街英语，如今已是地道表达。"
+  },
+  {
+    "id": "p055",
+    "scene": "社交",
+    "phrase": "catch up",
+    "cn": "叙旧；跟上进度",
+    "ex": "Let's grab coffee and catch up soon.",
+    "ex_cn": "找时间喝个咖啡叙叙旧吧。",
+    "words": "catch v. 追上｜up adv. 跟上；彻底",
+    "note": "catch up with sb 指叙旧或赶上进度；catch up on sth 指补做落下的工作。"
+  },
+  {
+    "id": "p056",
+    "scene": "社交",
+    "phrase": "it's on me",
+    "cn": "我请客",
+    "ex": "Lunch is on me today.",
+    "ex_cn": "今天午饭我请。",
+    "words": "it pron. 它｜is v. 是｜on prep. 由……承担｜me pron. 我",
+    "note": "指这顿我请客、我来买单；也可说 This one's on me。"
+  },
+  {
+    "id": "p057",
+    "scene": "社交",
+    "phrase": "show around",
+    "cn": "带某人参观",
+    "ex": "Let me show you around the office.",
+    "ex_cn": "我带你转转办公室。",
+    "words": "show v. 展示；带领｜around adv. 四处",
+    "note": "show sb around 指带某人四处参观；代词放中间：show you around。"
+  },
+  {
+    "id": "p058",
+    "scene": "社交",
+    "phrase": "small talk",
+    "cn": "寒暄；闲聊",
+    "ex": "I'm not great at small talk.",
+    "ex_cn": "我不太擅长寒暄。",
+    "words": "small adj. 小的｜talk n. 交谈",
+    "note": "指寒暄、闲聊，不涉及正经话题；make small talk 表示主动搭话。"
+  },
+  {
+    "id": "p059",
+    "scene": "社交",
+    "phrase": "throw a party",
+    "cn": "办个聚会",
+    "ex": "They're throwing a party for her promotion.",
+    "ex_cn": "他们为她升职办了个聚会。",
+    "words": "throw v. 抛；举办｜a art. 一个｜party n. 聚会",
+    "note": "throw 在口语里有“举办”的意思，throw a party 即办一场聚会。"
+  },
+  {
+    "id": "p060",
+    "scene": "社交",
+    "phrase": "give a ride",
+    "cn": "捎一程",
+    "ex": "Can you give me a ride to the station?",
+    "ex_cn": "能捎我去车站吗？",
+    "words": "give v. 给｜a art. 一次｜ride n. 搭车；一程",
+    "note": "指顺路捎人一程：Can you give me a ride? 也可说 give sb a lift。"
+  },
+  {
+    "id": "p061",
+    "scene": "社交",
+    "phrase": "make it",
+    "cn": "赶得上；能到场",
+    "ex": "I don't think I can make it to dinner tonight.",
+    "ex_cn": "今晚晚饭我恐怕赶不上。",
+    "words": "make v. 做成；到达｜it pron. 它",
+    "note": "口语中可表示“能赶到/能参加”，也可表示“做成了”；看语境：Can you make it to the party?"
+  },
+  {
+    "id": "p062",
+    "scene": "社交",
+    "phrase": "speak up",
+    "cn": "说出想法；直言",
+    "ex": "If you disagree, please speak up.",
+    "ex_cn": "如果有不同意见，请直说。",
+    "words": "speak v. 说｜up adv. 大声；起来",
+    "note": "指敢说出来、说出自己的意见，也可指“大声点”；speak up about sth。"
+  },
+  {
+    "id": "p063",
+    "scene": "社交",
+    "phrase": "in person",
+    "cn": "当面；本人",
+    "ex": "We've only met online, never in person.",
+    "ex_cn": "我们只在网上见过，还没见过本人。",
+    "words": "in prep. 在……中｜person n. 人；本人",
+    "note": "指当面、亲自到场，区别于线上或电话；常与 meet / attend 连用。"
+  },
+  {
+    "id": "p064",
+    "scene": "社交",
+    "phrase": "on the house",
+    "cn": "店家免费送的",
+    "ex": "The dessert is on the house.",
+    "ex_cn": "甜品是店里送的。",
+    "words": "on prep. 由……承担｜the art. 定冠词｜house n. 店家；酒馆",
+    "note": "指店家免费赠送、由店里请客：It's on the house。"
+  },
+  {
+    "id": "p065",
+    "scene": "学习",
+    "phrase": "brush up on",
+    "cn": "温习；把…捡起来",
+    "ex": "I need to brush up on my French before the trip.",
+    "ex_cn": "出发前我得把法语捡一捡。",
+    "words": "brush v. 刷；擦｜up adv. 彻底；起来｜on prep. 关于",
+    "note": "brush up on sth 指把生疏的技能或知识重新温习、捡起来。"
+  },
+  {
+    "id": "p066",
+    "scene": "学习",
+    "phrase": "grasp the concept",
+    "cn": "领会这个概念",
+    "ex": "It took her a while to grasp the concept.",
+    "ex_cn": "她花了好一会儿才领会这个概念。",
+    "words": "grasp v. 抓住；领会｜the art. 定冠词｜concept n. 概念",
+    "note": "指真正领会某个概念，比 understand 更强调“抓住要点”。"
+  },
+  {
+    "id": "p067",
+    "scene": "学习",
+    "phrase": "cram for",
+    "cn": "临时抱佛脚",
+    "ex": "I was up until 2 a.m. cramming for the exam.",
+    "ex_cn": "为了考试我熬夜突击到凌晨两点。",
+    "words": "cram v. 塞满；临时死记｜for prep. 为了",
+    "note": "指考前临时抱佛脚：cram for an exam；cram 也可指往脑子里硬塞。"
+  },
+  {
+    "id": "p068",
+    "scene": "学习",
+    "phrase": "pick up",
+    "cn": "自学到手；偶然学会",
+    "ex": "He picked up Spanish from his neighbors.",
+    "ex_cn": "他从邻居那儿学会了西班牙语。",
+    "words": "pick v. 捡｜up adv. 起来",
+    "note": "表示不是系统学，而是耳濡目染学会：pick up Spanish；也可指接人、去取东西。"
+  },
+  {
+    "id": "p069",
+    "scene": "学习",
+    "phrase": "look up",
+    "cn": "查一下（词、资料）",
+    "ex": "Look it up in the dictionary if you're not sure.",
+    "ex_cn": "不确定就查一下词典。",
+    "words": "look v. 看｜up adv. 向上；查找",
+    "note": "指查阅词、资料：look up a word；代词放中间：look it up。"
+  },
+  {
+    "id": "p070",
+    "scene": "学习",
+    "phrase": "make progress",
+    "cn": "取得进步",
+    "ex": "You're making good progress this month.",
+    "ex_cn": "这个月你进步不错。",
+    "words": "make v. 做出｜progress n. 进步",
+    "note": "progress 不可数，不加 a；make progress in/on sth 表示取得进步。"
+  },
+  {
+    "id": "p071",
+    "scene": "学习",
+    "phrase": "fall behind",
+    "cn": "落后；跟不上",
+    "ex": "I fell behind after missing two classes.",
+    "ex_cn": "缺了两节课之后我就跟不上了。",
+    "words": "fall v. 落下｜behind adv. 在后面",
+    "note": "指落后、跟不上进度；fall behind on sth 表示在某事上落下。"
+  },
+  {
+    "id": "p072",
+    "scene": "学习",
+    "phrase": "wrap your head around",
+    "cn": "弄明白；想通",
+    "ex": "It's hard to wrap your head around how big that number is.",
+    "ex_cn": "那个数字有多大，很难想象。",
+    "words": "wrap v. 包裹｜your pron. 你的｜head n. 脑袋｜around prep. 环绕",
+    "note": "字面“用脑袋把它包住”，指费劲弄明白、想通复杂的事；常接 it / sth。"
+  },
+  {
+    "id": "p073",
+    "scene": "学习",
+    "phrase": "rule of thumb",
+    "cn": "经验法则",
+    "ex": "As a rule of thumb, memorize ten phrases a day.",
+    "ex_cn": "按经验法则，每天记十个短语。",
+    "words": "rule n. 规则｜of prep. ……的｜thumb n. 大拇指",
+    "note": "字面“拇指规则”，指凭经验得出的粗略法则，并非精确标准。"
+  },
+  {
+    "id": "p074",
+    "scene": "学习",
+    "phrase": "take notes",
+    "cn": "记笔记",
+    "ex": "Try to take notes in your own words.",
+    "ex_cn": "尽量用自己的话记笔记。",
+    "words": "take v. 拿；记｜notes n. 笔记（复数）",
+    "note": "指记笔记；take note of sth（无 s）则是“注意、留意某事”，意思不同。"
+  },
+  {
+    "id": "p075",
+    "scene": "学习",
+    "phrase": "go over",
+    "cn": "过一遍；复习",
+    "ex": "Let's go over today's phrases before bed.",
+    "ex_cn": "睡前把今天的短语过一遍。",
+    "words": "go v. 走｜over prep. 越过；从头到尾",
+    "note": "指把内容再过一遍、复习或检查；go over sth with sb。"
+  },
+  {
+    "id": "p076",
+    "scene": "学习",
+    "phrase": "stick with it",
+    "cn": "坚持下去",
+    "ex": "Progress is slow, but stick with it.",
+    "ex_cn": "进步是慢，但要坚持下去。",
+    "words": "stick v. 坚持；粘住｜with prep. 跟随｜it pron. 它",
+    "note": "指坚持下去、不放弃；stick with a plan 也可指坚持某个方案。"
+  },
+  {
+    "id": "p077",
+    "scene": "情绪",
+    "phrase": "blown away",
+    "cn": "被惊艳到；大受震撼",
+    "ex": "I was blown away by the view from the top.",
+    "ex_cn": "山顶的景色让我彻底震撼。",
+    "words": "blown v. 吹（blow 过去分词）｜away adv. 离开",
+    "note": "blow sb away 指让人极度惊艳或震撼；口语常说：I was blown away。"
+  },
+  {
+    "id": "p078",
+    "scene": "情绪",
+    "phrase": "under the weather",
+    "cn": "身体不太舒服",
+    "ex": "I'm feeling a bit under the weather today.",
+    "ex_cn": "我今天有点不舒服。",
+    "words": "under prep. 在……下面｜the art. 定冠词｜weather n. 天气",
+    "note": "字面“在天气下面”，委婉说法，指身体不适、有点不舒服。"
+  },
+  {
+    "id": "p079",
+    "scene": "情绪",
+    "phrase": "burn out",
+    "cn": "累垮；耗尽",
+    "ex": "Working every weekend will burn you out.",
+    "ex_cn": "每个周末都加班会把你累垮。",
+    "words": "burn v. 烧｜out adv. 耗尽；熄灭",
+    "note": "指人因长期压力累垮、职业倦怠；动词 burn out，名词 burnout。"
+  },
+  {
+    "id": "p080",
+    "scene": "情绪",
+    "phrase": "on edge",
+    "cn": "紧张不安",
+    "ex": "Everyone was on edge before the results came out.",
+    "ex_cn": "结果出来前大家都很紧张。",
+    "words": "on prep. 在……上｜edge n. 边缘",
+    "note": "字面“站在边缘上”，指紧张不安、神经紧绷；常与 be / feel 连用。"
+  },
+  {
+    "id": "p081",
+    "scene": "情绪",
+    "phrase": "put off",
+    "cn": "拖延；往后推",
+    "ex": "Don't put off the hard tasks until tomorrow.",
+    "ex_cn": "别把难的事拖到明天。",
+    "words": "put v. 放｜off adv. 推迟；离开",
+    "note": "put off sth/doing sth 指拖延或推迟；代词放中间：put it off。"
+  },
+  {
+    "id": "p082",
+    "scene": "情绪",
+    "phrase": "cheer up",
+    "cn": "振作起来；变高兴",
+    "ex": "The good news cheered her up.",
+    "ex_cn": "那个好消息让她振作了起来。",
+    "words": "cheer v. 使高兴｜up adv. 起来",
+    "note": "可作祈使句安慰人：Cheer up!；cheer sb up 指让别人振作。"
+  },
+  {
+    "id": "p083",
+    "scene": "情绪",
+    "phrase": "fed up with",
+    "cn": "受够了；烦透了",
+    "ex": "I'm fed up with the constant delays.",
+    "ex_cn": "我对一再拖延彻底厌烦了。",
+    "words": "fed v. 喂（feed 过去分词）｜up adv. 满；够｜with prep. 对",
+    "note": "be fed up with sth/sb 指受够了、烦透了；fed 原为“被喂到撑”。"
+  },
+  {
+    "id": "p084",
+    "scene": "情绪",
+    "phrase": "over the moon",
+    "cn": "欣喜若狂",
+    "ex": "She was over the moon about the offer.",
+    "ex_cn": "拿到这个录用通知她高兴坏了。",
+    "words": "over prep. 越过；在……之上｜the art. 定冠词｜moon n. 月亮",
+    "note": "字面“越过月亮”，指欣喜若狂；多作表语：She's over the moon。"
+  },
+  {
+    "id": "p085",
+    "scene": "情绪",
+    "phrase": "take it easy",
+    "cn": "放轻松；别太拼",
+    "ex": "Take it easy this weekend; you've earned it.",
+    "ex_cn": "周末好好放松，这是你应得的。",
+    "words": "take v. 拿；采取｜it pron. 它｜easy adj. 轻松的",
+    "note": "口语常用，劝人放轻松、别太拼，也可用于告别：Take it easy!"
+  },
+  {
+    "id": "p086",
+    "scene": "情绪",
+    "phrase": "weigh on someone",
+    "cn": "让人心里发沉",
+    "ex": "The decision weighed on him for days.",
+    "ex_cn": "这个决定让他心里压了好几天。",
+    "words": "weigh v. 压；重｜on prep. 压在……上｜someone pron. 某人",
+    "note": "指某事让人心里发沉、成为负担；也可说 weigh heavily on sb。"
+  },
+  {
+    "id": "p087",
+    "scene": "时间",
+    "phrase": "ahead of schedule",
+    "cn": "提前于计划",
+    "ex": "We finished two weeks ahead of schedule.",
+    "ex_cn": "我们比计划提前两周完成。",
+    "words": "ahead adv. 在前｜of prep. ……的｜schedule n. 进度表",
+    "note": "指比计划提前完成；反义 behind schedule；ahead of time 则泛指提前。"
+  },
+  {
+    "id": "p088",
+    "scene": "时间",
+    "phrase": "at short notice",
+    "cn": "临时通知；给的时间很紧",
+    "ex": "Thanks for coming on such short notice.",
+    "ex_cn": "谢谢你这么临时还赶过来。",
+    "words": "at prep. 在（某状态）｜short adj. 短的｜notice n. 通知；预告",
+    "note": "指通知给得很晚、时间很紧；美式也说 on short notice。"
+  },
+  {
+    "id": "p089",
+    "scene": "时间",
+    "phrase": "around the corner",
+    "cn": "就在眼前；临近",
+    "ex": "Final exams are just around the corner.",
+    "ex_cn": "期末考就在眼前了。",
+    "words": "around prep. 围绕；拐过｜the art. 定冠词｜corner n. 拐角",
+    "note": "字面“拐角就到”，指某事临近、很快发生；主语多为时间或事件。"
+  },
+  {
+    "id": "p090",
+    "scene": "时间",
+    "phrase": "from scratch",
+    "cn": "从零开始",
+    "ex": "We rebuilt the site from scratch.",
+    "ex_cn": "我们把网站从零重做了一遍。",
+    "words": "from prep. 从｜scratch n. 起点；零",
+    "note": "指从零开始、从头做起，不借助现成基础：build it from scratch。"
+  },
+  {
+    "id": "p091",
+    "scene": "时间",
+    "phrase": "in the long run",
+    "cn": "从长远看",
+    "ex": "Saving early pays off in the long run.",
+    "ex_cn": "早存钱从长远看是划算的。",
+    "words": "in prep. 在……中｜the art. 定冠词｜long adj. 长的｜run n. 一段时期",
+    "note": "run 在此指“一段时间”；in the long run 意为从长远看，反义 in the short run。"
+  },
+  {
+    "id": "p092",
+    "scene": "时间",
+    "phrase": "sooner or later",
+    "cn": "迟早",
+    "ex": "Sooner or later you'll have to decide.",
+    "ex_cn": "你迟早得做决定。",
+    "words": "sooner adv. 更早｜or conj. 或者｜later adv. 更晚",
+    "note": "固定说法，指迟早、早晚会发生；作状语，常与 will 连用。"
+  },
+  {
+    "id": "p093",
+    "scene": "时间",
+    "phrase": "once in a while",
+    "cn": "偶尔",
+    "ex": "I still meet her for coffee once in a while.",
+    "ex_cn": "我偶尔还会和她咖啡店见个面。",
+    "words": "once adv. 一次｜in prep. 在……里｜a art. 一｜while n. 一段时间",
+    "note": "指偶尔、时不时；相当于 occasionally / from time to time。"
+  },
+  {
+    "id": "p094",
+    "scene": "时间",
+    "phrase": "by all means",
+    "cn": "当然可以；尽管",
+    "ex": "By all means, borrow my notes.",
+    "ex_cn": "当然可以，笔记拿去用吧。",
+    "words": "by prep. 通过｜all det. 所有｜means n. 方式；手段",
+    "note": "口语中表示“当然可以、尽管”，用于爽快答应请求；字面“用尽一切办法”。"
+  },
+  {
+    "id": "p095",
+    "scene": "时间",
+    "phrase": "in the meantime",
+    "cn": "在此期间",
+    "ex": "Dinner will be ready at eight; in the meantime, relax.",
+    "ex_cn": "晚饭八点好，这期间你先歇着。",
+    "words": "in prep. 在……里｜the art. 定冠词｜mean adj. 中间的｜time n. 时间",
+    "note": "指在此期间、与此同时，连接前后两件事；相当于 meanwhile。"
+  },
+  {
+    "id": "p096",
+    "scene": "时间",
+    "phrase": "on the spot",
+    "cn": "当场；立刻",
+    "ex": "He answered the question on the spot.",
+    "ex_cn": "他当场回答了那个问题。",
+    "words": "on prep. 在……上｜the art. 定冠词｜spot n. 地点；现场",
+    "note": "指当场、立刻；put sb on the spot 则是“让人当场为难”。"
+  },
+  {
+    "id": "p097",
+    "scene": "解决问题",
+    "phrase": "figure out",
+    "cn": "弄明白；想出",
+    "ex": "We need to figure out why the app keeps crashing.",
+    "ex_cn": "我们得弄清楚应用为什么一直崩。",
+    "words": "figure n./v. 数字；想｜out adv. 出来；透彻",
+    "note": "指弄明白、想出办法；后接从句或名词：figure out why...。"
+  },
+  {
+    "id": "p098",
+    "scene": "解决问题",
+    "phrase": "sort out",
+    "cn": "理清；解决",
+    "ex": "It took a day to sort out the mix-up.",
+    "ex_cn": "这个乌龙花了一天理顺。",
+    "words": "sort v. 分类；整理｜out adv. 出来",
+    "note": "指把混乱的事理清、解决；sort sth out 或 sort out sth 均可。"
+  },
+  {
+    "id": "p099",
+    "scene": "解决问题",
+    "phrase": "work around",
+    "cn": "绕开；变通处理",
+    "ex": "We can work around the missing data for now.",
+    "ex_cn": "数据缺失的问题我们暂时能绕过去。",
+    "words": "work v. 工作；运作｜around prep. 绕过",
+    "note": "指绕开障碍、用变通办法处理问题；名词形式 workaround（变通方案）。"
+  },
+  {
+    "id": "p100",
+    "scene": "解决问题",
+    "phrase": "get to the bottom of",
+    "cn": "彻底查清",
+    "ex": "Let's get to the bottom of this error.",
+    "ex_cn": "我们把这个错误查到底。",
+    "words": "get v. 到达｜to prep. 到｜the art. 定冠词｜bottom n. 底部｜of prep. ……的",
+    "note": "字面“到达……的底部”，指彻底查清真相或根因：get to the bottom of the issue。"
+  },
+  {
+    "id": "p101",
+    "scene": "解决问题",
+    "phrase": "in the dark",
+    "cn": "蒙在鼓里；不知情",
+    "ex": "I was completely in the dark about the change.",
+    "ex_cn": "这个变动我完全不知情。",
+    "words": "in prep. 在……里｜the art. 定冠词｜dark n. 黑暗",
+    "note": "字面“在黑暗里”，指不知情、被蒙在鼓里；keep sb in the dark 表示瞒着某人。"
+  },
+  {
+    "id": "p102",
+    "scene": "解决问题",
+    "phrase": "down to the wire",
+    "cn": "拖到最后一刻",
+    "ex": "The negotiation went down to the wire.",
+    "ex_cn": "谈判一直拖到最后一刻。",
+    "words": "down prep. 下；一直到｜to prep. 到｜the art. 定冠词｜wire n. 终点线（原指赛马拉线）",
+    "note": "源自赛马冲线，指一直拖到最后一刻才见分晓；常与 go / come 连用。"
+  },
+  {
+    "id": "p103",
+    "scene": "解决问题",
+    "phrase": "trade-off",
+    "cn": "权衡；取舍",
+    "ex": "Speed and accuracy are always a trade-off.",
+    "ex_cn": "速度和准确总要有所取舍。",
+    "words": "trade n./v. 交换；权衡｜off adv. 离开",
+    "note": "指取舍、权衡，得此失彼；常与 make a trade-off between A and B 连用。"
+  },
+  {
+    "id": "p104",
+    "scene": "解决问题",
+    "phrase": "back and forth",
+    "cn": "反复来回；拉扯",
+    "ex": "After weeks of back and forth, they finally agreed.",
+    "ex_cn": "来回拉扯了几周，他们终于达成一致。",
+    "words": "back adv. 向后｜and conj. 和｜forth adv. 向前",
+    "note": "指来回反复、来回拉扯；可作副词或名词：emails going back and forth。"
+  },
+  {
+    "id": "p105",
+    "scene": "解决问题",
+    "phrase": "dead end",
+    "cn": "死胡同；走不通的路",
+    "ex": "That approach turned out to be a dead end.",
+    "ex_cn": "那条路最后证明走不通。",
+    "words": "dead adj. 死的；不通的｜end n. 尽头",
+    "note": "字面“走不通的尽头”，指死胡同、没有出路的局面；可作名词或形容词。"
+  },
+  {
+    "id": "p106",
+    "scene": "解决问题",
+    "phrase": "turn out",
+    "cn": "结果证明是",
+    "ex": "The plan turned out better than we expected.",
+    "ex_cn": "结果比我们预想的要好。",
+    "words": "turn v. 转｜out adv. 出来；结果",
+    "note": "指结果证明是、原来是；常用 It turns out that... 或 turn out to be。"
+  },
+  {
+    "id": "p107",
+    "scene": "解决问题",
+    "phrase": "keep in mind",
+    "cn": "记住；考虑到",
+    "ex": "Keep in mind that the data is two years old.",
+    "ex_cn": "记住这份数据是两年前的。",
+    "words": "keep v. 保持｜in prep. 在……里｜mind n. 头脑",
+    "note": "指记住、把某事放在心上；后接 that 从句或名词：Keep in mind that...。"
+  },
+  {
+    "id": "p108",
+    "scene": "解决问题",
+    "phrase": "make sense",
+    "cn": "说得通；有道理",
+    "ex": "Does that make sense to you?",
+    "ex_cn": "你觉得这样讲得通吗？",
+    "words": "make v. 产生｜sense n. 意义；道理",
+    "note": "指说得通、有道理；make sense of sth 则是“弄懂某事”。"
+  },
+  {
+    "id": "p109",
+    "scene": "科技",
+    "phrase": "roll out",
+    "cn": "上线；向用户推出",
+    "ex": "We'll roll out the update to all users next week.",
+    "ex_cn": "下周向所有用户推送这个更新。",
+    "words": "roll v. 滚动｜out adv. 出去",
+    "note": "原指把产品从仓库滚出来，指上线、向用户推出；名词写作 rollout。"
+  },
+  {
+    "id": "p110",
+    "scene": "科技",
+    "phrase": "opt in",
+    "cn": "主动选择加入",
+    "ex": "Users can opt in to the new feature.",
+    "ex_cn": "用户可以自行决定是否启用新功能。",
+    "words": "opt v. 选择｜in adv. 进入",
+    "note": "指主动选择加入或订阅；opt out 则是主动退出；名词 opt-in。"
+  },
+  {
+    "id": "p111",
+    "scene": "科技",
+    "phrase": "iron out",
+    "cn": "清掉（小问题）；磨平",
+    "ex": "We still need to iron out a few bugs.",
+    "ex_cn": "还有几个小 bug 要清掉。",
+    "words": "iron v. 熨平｜out adv. 出来",
+    "note": "字面“熨平褶皱”，指把小问题逐个清掉、磨平分歧：iron out the kinks。"
+  },
+  {
+    "id": "p112",
+    "scene": "科技",
+    "phrase": "scale up",
+    "cn": "扩大规模",
+    "ex": "The system has to scale up fast.",
+    "ex_cn": "系统必须快速扩容。",
+    "words": "scale n. 规模；刻度｜up adv. 向上",
+    "note": "指扩大规模、提升产能；反义 scale down（缩减规模）。"
+  },
+  {
+    "id": "p113",
+    "scene": "科技",
+    "phrase": "plug in",
+    "cn": "接入（接口、服务）",
+    "ex": "We plugged in the payment API last night.",
+    "ex_cn": "昨晚我们接上了支付接口。",
+    "words": "plug n. 插头｜in adv. 进入",
+    "note": "字面“插上插头”，指接入接口或第三方服务；名词 plug-in 指插件。"
+  },
+  {
+    "id": "p114",
+    "scene": "科技",
+    "phrase": "out of sync",
+    "cn": "不同步；对不上",
+    "ex": "The two spreadsheets are out of sync.",
+    "ex_cn": "两张表的数据对不上。",
+    "words": "out of prep. 脱离｜sync n. 同步（synchronization 缩写）",
+    "note": "指不同步、对不上；反义 in sync；可指数据、节奏或人之间的配合。"
+  },
+  {
+    "id": "p115",
+    "scene": "科技",
+    "phrase": "user-friendly",
+    "cn": "好用；易上手",
+    "ex": "The dashboard should be simple and user-friendly.",
+    "ex_cn": "这个界面要简单、好用。",
+    "words": "user n. 用户｜friendly adj. 友好的",
+    "note": "复合形容词，指好用、易上手；名词形式 user-friendliness。"
+  },
+  {
+    "id": "p116",
+    "scene": "科技",
+    "phrase": "test the waters",
+    "cn": "试水；先探探反应",
+    "ex": "They're testing the waters with a small pilot.",
+    "ex_cn": "他们先做个小试点试水。",
+    "words": "test v. 测试｜the art. 定冠词｜waters n. 水域（复数）",
+    "note": "字面“先探探水温”，指试水、先摸清反应再决定；waters 用复数表水域。"
+  }
+]
