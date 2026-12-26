@@ -1,0 +1,52 @@
+name: daily-phrase-push
+
+on:
+  schedule:
+    - cron: "30 4 * * *"   # UTC 04:30 = 北京时间 12:30
+  workflow_dispatch:
+  push:
+    paths:
+      - "run-now.txt"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-phrase-push
+  cancel-in-progress: false
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: Asia/Shanghai
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate card and push to WeChat
+        env:
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+        run: python scripts/push.py
+
+      - name: Commit progress back
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json outbox data/phrases.json
+          if git diff --cached --quiet; then
+            echo "no changes to commit"
+            exit 0
+          fi
+          git commit -m "chore: daily push $(date +%F)"
+          for i in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase origin main
+          done
+          exit 1
