@@ -7,8 +7,9 @@
   python scripts/push.py            # 正常执行：生成卡片 -> 推送到微信 -> 推进进度
   python scripts/push.py --dry-run  # 只打印卡片，不推送、不写状态
   python scripts/push.py --preview  # 只写 outbox 文件，不推送、不推进进度
+  python scripts/push.py --test     # 发送一条云端连通性测试，不推进进度
 
-退出码：0 成功（含无 token 已落盘的情形）；1 失败（状态不推进，可重跑）。
+退出码：0 成功或今日已推送；1 配置/推送失败（状态不推进）。
 """
 import argparse
 import json
@@ -126,18 +127,49 @@ def send_pushpplus(token, title, content):
     return json.loads(body)
 
 
+def push_message(token, title, content):
+    try:
+        res = send_pushpplus(token, title, content)
+    except (urllib.error.URLError, TimeoutError, ValueError):
+        print("[error] PushPlus 请求失败；进度未推进，请检查服务后重跑。")
+        return False
+    if not isinstance(res, dict) or str(res.get("code")) != "200":
+        code = res.get("code", "unknown") if isinstance(res, dict) else "invalid-response"
+        print(f"[error] PushPlus 返回失败，code={code}；进度未推进。")
+        return False
+    return True
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="只打印卡片，不推送、不改状态")
     ap.add_argument("--preview", action="store_true", help="只写卡片文件，不推送、不改状态")
+    ap.add_argument("--test", action="store_true", help="只发送连通性测试，不写卡片、不改状态")
     args = ap.parse_args()
 
     today = date.today()
+    cfg = load_json(CONFIG_FILE, {})
+    token = (os.environ.get("PUSHPLUS_TOKEN") or cfg.get("token") or "").strip()
+    if not (args.dry_run or args.preview) and not token:
+        print("[error] 未配置 PushPlus token；请设置 Actions Secret PUSHPLUS_TOKEN 或本机 push_config.json。")
+        print("[error] 未推送、未写卡片、进度未推进。")
+        return 1
+    if args.test:
+        if args.dry_run or args.preview:
+            ap.error("--test 不能与 --dry-run / --preview 同用")
+        ok = push_message(token, "每日短语 · 云端连通测试", "GitHub Actions 已连接 PushPlus。每天北京时间 12:30 生成短语卡片；本条测试不改变学习进度。")
+        if ok:
+            print("[ok] PushPlus 已接受测试推送；卡片与学习进度未改变。")
+        return 0 if ok else 1
+
     items = interleave(load_items())
     by_id = {it["id"]: it for it in items}
     state = load_json(STATE_FILE, {"next": 0, "history": []})
     history = state.get("history", [])
     nxt = int(state.get("next", 0))
+    if not (args.dry_run or args.preview) and any(rec.get("date") == today.isoformat() for rec in history):
+        print(f"[skip] {today.isoformat()} 已推送，跳过重复执行；进度未改变。")
+        return 0
 
     remaining = len(items) - nxt
     if remaining < NEW_PER_DAY:
@@ -171,30 +203,16 @@ def main():
         print("[preview] 未推送、未推进进度。")
         return 0
 
-    cfg = load_json(CONFIG_FILE, {})
-    token = (os.environ.get("PUSHPLUS_TOKEN") or cfg.get("token") or "").strip()
-    if not token:
-        print("[skip] 未配置 PushPlus token，本次只写文件不推送。")
-        print(f"[skip] 在 {CONFIG_FILE} 的 token 字段填入后即可推送；本轮进度未推进。")
-        return 0
-
-    try:
-        res = send_pushpplus(token, title, card)
-    except (urllib.error.URLError, TimeoutError, ValueError) as e:
-        print(f"[error] 推送请求失败: {e}")
-        print("[error] 进度未推进，修复后重跑即可（不会漏发）。")
-        return 1
-
-    if str(res.get("code")) != "200":
-        print(f"[error] PushPlus 返回失败: {res}")
-        print("[error] 进度未推进，修复后重跑即可。")
+    if not push_message(token, title, card):
         return 1
 
     state["next"] = nxt + len(new_items)
     history.append({"date": today.isoformat(), "ids": new_ids})
     state["history"] = history[-60:]
-    with open(STATE_FILE, "w", encoding="utf-8") as f:
+    temp_state = STATE_FILE + ".tmp"
+    with open(temp_state, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=2)
+    os.replace(temp_state, STATE_FILE)
     print(f"[ok] 已推送：{title}")
     print(f"[ok] 进度推进到 {state['next']}/{len(items)}，复习 {len(rev_items)} 条。")
     return 0
